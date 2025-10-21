@@ -1,0 +1,1 @@
+AI Tutor (HTML/CSS/JS) - Updated with School, College, and Professional tracks\n\nSample video included at assets/videos/WhatsApp Video 2025-10-11 at 9.05.12 AM.mp4\n\nOpen index.html in a browser (extract the ZIP first). Use a local server (python -m http.server) for best experience.\n

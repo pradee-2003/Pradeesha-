@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Tutor - Signup</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="center">
+    <h1>AI Tutor</h1>
+    <div class="card">
+      <h2>Sign up</h2>
+      <form id="signupForm">
+        <input id="name" placeholder="Your name" required />
+        <input id="email" type="email" placeholder="Email" required />
+        <input id="password" type="password" placeholder="Password" required />
+        <label for="ageGroup">Choose learning path</label>
+        <select id="ageGroup">
+          <option value="school">School</option>
+          <option value="college">College</option>
+          <option value="professional">Professional</option>
+        </select>
+        <button type="submit">Create account</button>
+      </form>
+      <p>Already have an account? <a href="index.html">Login</a></p>
+    </div>
+  </main>
+  <script src="js/auth.js"></script>
+</body>
+</html>

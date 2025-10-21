@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Select Learning Path</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <main class="center">
+    <h1>Select Your Learning Path</h1>
+    <div class="card grid-3">
+      <button onclick="selectAge('school')">School</button>
+      <button onclick="selectAge('college')">College</button>
+      <button onclick="selectAge('professional')">Professional</button>
+    </div>
+  </main>
+  <script>
+  function selectAge(a){ localStorage.setItem('ageGroup', a); window.location.href='dashboard.html'; }
+  const user = localStorage.getItem('loggedInUser'); if(!user) window.location.href='index.html';
+  </script>
+</body>
+</html>
